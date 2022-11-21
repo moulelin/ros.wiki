@@ -1,6 +1,6 @@
 ### [Practical ROS for non robot specialists](home)
 
-- [Installation guide](./docs/InstallationGuide)
+- [Installation guide](./docs/InstallationGuide.md)
 - [CheatSheet](/docs/CheatSheet)
 ---
 - [Welcome](home)
