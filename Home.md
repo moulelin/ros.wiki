@@ -9,7 +9,7 @@ Prerequisites of this course (can be learned during the course):
 - Basic knowledge in using Linux systems
 
 During the lectures the main topics will be:
-1. [Introduction to ROS](docs/Introduction-of-ROS)
+1. [Introduction to ROS](https://github.com/moulelin/ros/wiki/docs/Introduction-of-ROS)
 2. [Basic Node operations](docs/Basic-Examinations)
 3. ROS communication patterns in two parts ([pt1](docs/ROS-Communication-1) and [pt2](docs/ROS-Communication-2))
 4. Modeling a robot in two parts ([pt1](docs/Robot-modeling-1) and [pt2](docs/Robot-modeling-2))

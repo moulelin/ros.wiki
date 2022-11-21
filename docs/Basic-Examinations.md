@@ -1,6 +1,6 @@
 ![](pics/LOGOS.png)
 
-[[_TOC_]]
+
 
 In this lecture we will see:
 - Basics of a ROS project build (catkin) through an example
