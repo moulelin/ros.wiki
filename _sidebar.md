@@ -4,7 +4,7 @@
 - [CheatSheet](/docs/CheatSheet)
 ---
 - [Welcome](home)
-- [P01 - Introduction](https://github.com/moulelin/ros/wiki/docs/Introduction-of-ROS.md)
+- [P01 - Introduction](https://github.com/moulelin/ros/wiki/docs/Introduction-of-ROS)
 - [P02 - ROS Basic Examinations](docs/Basic-Examinations)
 - [P03 - ROS Basic Node usage](docs/Basic-Node-usage)
 - [P04 - ROS Communication I](docs/ROS-Communication-1)
