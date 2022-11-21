@@ -1,7 +1,7 @@
 ### [Practical ROS for non robot specialists](home)
 
-- [Installation guide](docs/InstallationGuide)
-- [CheatSheet](docs/CheatSheet)
+- [Installation guide](/docs/InstallationGuide)
+- [CheatSheet](/docs/CheatSheet)
 ---
 - [Welcome](home)
 - [P01 - Introduction](docs/Introduction-of-ROS)
