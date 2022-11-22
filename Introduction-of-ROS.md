@@ -1,4 +1,4 @@
-![](/docs/pics/LOGOS.png)
+![](docs/pics/LOGOS.png)
 
 [[_TOC_]]
 
